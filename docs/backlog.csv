@@ -1,0 +1,15 @@
+﻿Order,Title,Requirement,Priority,Story points,Sprint,Owner,State
+1,See sites on the map,FR-01,Must,5,S1,Nurbauly Dinara,To do
+2,Open a site card,FR-02,Must,3,S1,Nurbauly Dinara,To do
+3,Filter by theme and district,FR-03,Must,3,S1,Nurbauly Dinara,Logic in PoC
+4,Build an optimised route,FR-06,Must,8,S1,Ulnaz Seitzhan,Logic in PoC
+5,Choose the start,FR-07,Must,2,S1,Ulnaz Seitzhan,Logic in PoC
+6,See distance and time,FR-08,Must,3,S1,Ulnaz Seitzhan,Logic in PoC
+7,Use road distances with fallback,FR-14,Must,5,S2,Ulnaz Seitzhan,To do
+8,Search by name,FR-04,Should,3,S2,Nurbauly Dinara,To do
+9,Find nearby sites,FR-05,Should,3,S2,Nurbauly Dinara,Logic in PoC
+10,Follow a thematic route,FR-09,Should,5,S2,Nurbauly Dinara,To do
+11,Reject invalid data,FR-12,Must,3,S3,Nurbauly Dinara,Logic in PoC
+12,Edit site records,FR-11,Should,8,S3,Ulnaz Seitzhan,To do
+13,Share a route link,FR-10,Could,3,S3,Ulnaz Seitzhan,To do
+14,"Use KZ, RU or EN interface",FR-13,Should,5,S4,Nurbauly Dinara,To do

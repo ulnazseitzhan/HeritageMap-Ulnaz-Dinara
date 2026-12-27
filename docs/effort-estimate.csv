@@ -1,0 +1,20 @@
+﻿ID,Task,Owner,O,M,P,E,Week,Depends on,Requirement
+T-01,Check the 17 remaining site records against their source pages,Nurbauly Dinara,3,5,8,5.2,5,-,NFR-04
+T-02,REST API for sites and routes,Ulnaz Seitzhan,5,8,12,8.2,5,PoC,"FR-06, FR-08"
+T-03,"Map page with markers, filters and site card",Nurbauly Dinara,6,9,14,9.3,5,T-02,FR-01 to FR-03
+T-04,Route panel connected to the API,Ulnaz Seitzhan,4,6,10,6.3,5,T-02,FR-06 to FR-08
+T-05,PostGIS schema and data import,Nurbauly Dinara,4,6,10,6.3,6,T-01,"FR-01, FR-12"
+T-06,Road distances from OSRM with fallback,Ulnaz Seitzhan,6,9,15,9.5,6,T-02,FR-14
+T-07,Exact method for small routes,Ulnaz Seitzhan,2,3,5,3.2,6,PoC,NFR-01
+T-08,Name search and nearby sites,Nurbauly Dinara,3,5,8,5.2,6,T-05,"FR-04, FR-05"
+T-09,Three thematic routes,Nurbauly Dinara,4,6,9,6.2,7,T-05,FR-09
+T-10,Editor sign-in and site editing,Ulnaz Seitzhan,6,9,14,9.3,7,T-05,FR-11
+T-11,Validation and change history,Nurbauly Dinara,3,5,8,5.2,7,T-05,FR-12
+T-12,Shareable route link,Ulnaz Seitzhan,3,5,8,5.2,7,T-04,FR-10
+T-13,Interface in three languages,Nurbauly Dinara,5,7,11,7.3,8,T-03,FR-13
+T-14,End-to-end and performance tests,Ulnaz Seitzhan,5,8,12,8.2,8,"T-06, T-10","NFR-02, NFR-03"
+T-15,"Deployment, HTTPS and backup",Ulnaz Seitzhan,4,6,10,6.3,8,T-05,"NFR-06, NFR-08"
+T-16,"Usability test with five participants, fixes",Nurbauly Dinara,5,8,12,8.2,9,"T-13, T-15",Evaluation
+T-17,"Security, privacy and accessibility check",Ulnaz Seitzhan,3,5,8,5.2,9,T-15,NFR-05 to NFR-07
+T-18,Evaluation report,Ulnaz Seitzhan,3,5,8,5.2,10,"T-14, T-16",NFR-01 to NFR-10
+T-19,Final documentation and demonstration,Nurbauly Dinara,4,6,9,6.2,10,T-18,All

@@ -1,0 +1,22 @@
+sequenceDiagram
+    actor V as Visitor
+    participant W as Route panel
+    participant A as REST API
+    participant C as Catalogue
+    participant P as Route planner
+    participant D as Distance provider
+    V->>W: Selects sites and start point
+    W->>A: POST /api/routes
+    A->>C: Load selected sites
+    C-->>A: Sites with coordinates
+    A->>P: Plan route
+    P->>D: Request distance matrix
+    alt OSRM answers in time
+        D-->>P: Road distances
+    else OSRM unavailable
+        D-->>P: Straight line x 1.3, marked as estimate
+    end
+    P->>P: Nearest neighbour, then 2-opt
+    P-->>A: Order, length, time
+    A-->>W: 200 OK, route JSON
+    W-->>V: Draws route and list of stops

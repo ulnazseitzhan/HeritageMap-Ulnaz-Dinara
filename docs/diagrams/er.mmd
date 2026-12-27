@@ -1,0 +1,49 @@
+erDiagram
+    DISTRICT ||--o{ SITE : contains
+    THEME ||--o{ SITE : classifies
+    SITE ||--|{ SITE_SOURCE : "is supported by"
+    SITE ||--o{ ROUTE_STOP : "appears in"
+    ROUTE ||--|{ ROUTE_STOP : "consists of"
+    EDITOR ||--o{ SITE_CHANGE : makes
+    SITE ||--o{ SITE_CHANGE : "is changed by"
+    SITE {
+        uuid id PK
+        int district_id FK
+        int theme_id FK
+        text name_kk
+        text name_ru
+        text name_en
+        text period
+        geography location
+        bool verified
+        int visit_minutes
+    }
+    SITE_SOURCE {
+        int id PK
+        uuid site_id FK
+        text url
+        date checked_on
+    }
+    ROUTE {
+        uuid id PK
+        text title
+        bool is_curated
+        numeric length_km
+    }
+    ROUTE_STOP {
+        uuid route_id PK, FK
+        int position PK
+        uuid site_id FK
+    }
+    EDITOR {
+        int id PK
+        text email
+        text password_hash
+    }
+    SITE_CHANGE {
+        int id PK
+        uuid site_id FK
+        int editor_id FK
+        timestamptz changed_at
+        jsonb old_values
+    }

@@ -1,0 +1,5 @@
+digraph G { graph [fontname="Liberation Sans",fontsize=13,nodesep=.35,ranksep=.55,dpi=170]; node [fontname="Liberation Sans",fontsize=12,shape=box,style=filled,fillcolor=white]; edge [fontname="Liberation Sans",fontsize=10.5]; rankdir=TB; compound=true;
+subgraph cluster_w { label="Browser: React application"; map [label="Map view\n(Leaflet)"]; card [label="Site card\nand filters"]; panel [label="Route panel"]; }
+subgraph cluster_a { label="Server: FastAPI application"; labelloc=b; labeljust=r; api [label="REST API"]; cat [label="Catalogue\ncatalog.py (PoC)",fillcolor="#e6e6e6"]; route [label="Route planner\nrouting.py (PoC)",fillcolor="#e6e6e6"]; dist [label="Distance provider\ngeo.py (PoC)",fillcolor="#e6e6e6"]; auth [label="Editor access"]; }
+db [label="PostgreSQL + PostGIS",shape=cylinder]; osrm [label="OSRM"];
+map->api; card->api; panel->api; api->auth; api->cat; api->route; route->dist; cat->db; auth->db; dist->osrm [label="road distances,\nfallback: straight line"]; }

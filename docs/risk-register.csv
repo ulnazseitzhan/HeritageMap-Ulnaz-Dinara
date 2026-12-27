@@ -1,0 +1,9 @@
+﻿ID,Risk,Type,Probability,Lost hours,Cash KZT,Impact KZT,Expected value KZT,Owner,Response,Warning sign
+R-01,Straight-line distances give a poor order where roads make a detour,Technical,0.4,10,0,25000,10000.0,Ulnaz Seitzhan,Reduce: use OSRM road distances in week 6; keep the estimate label,OSRM order differs on more than 20% of test routes
+R-02,OSRM needs more memory than the server has,"Technical, financial",0.25,6,15000,30000,7500.0,Ulnaz Seitzhan,Reduce: load only a Kazakhstan extract; precompute the distance table if needed,Memory use above 80% in the week 6 trial
+R-03,Site coordinates or dates are wrong or sources disagree,Data,0.5,8,0,20000,10000.0,Nurbauly Dinara,"Reduce: check every record, show the source, record conflicts",More than 2 of 17 records differ from the source page
+R-04,New Year holidays reduce working time in weeks 5 and 6,Schedule,0.5,8,0,20000,10000.0,Nurbauly Dinara,Reduce: only Must items in week 5; T-07 and T-08 can move to week 7,Less than half of the S1 points done by 31 December
+R-05,One team member becomes unavailable,Resource,0.15,25,0,62500,9375.0,Ulnaz Seitzhan,Reduce: review each other's code; keep the README runnable,No reply or commits for 3 days
+R-06,Public map tile service limits or blocks traffic,"External, financial",0.2,3,10000,17500,3500.0,Nurbauly Dinara,Transfer: switch to another tile provider through one setting,HTTP 403 or 429 from the tile server
+R-07,Hosting costs exceed the planned limit,Financial,0.2,2,20000,25000,5000.0,Ulnaz Seitzhan,"Avoid: one small server, monthly cost check, spending alert","Monthly bill above 10,000 KZT"
+R-08,Too few participants for the usability test,Evaluation,0.3,5,0,12500,3750.0,Nurbauly Dinara,Reduce: invite eight people for five places by week 8,Fewer than five confirmations by 22 January

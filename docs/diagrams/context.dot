@@ -1,0 +1,6 @@
+digraph G { graph [fontname="Liberation Sans",fontsize=13,nodesep=.35,ranksep=.55,dpi=170]; node [fontname="Liberation Sans",fontsize=12,shape=box,style=filled,fillcolor=white]; edge [fontname="Liberation Sans",fontsize=10.5]; rankdir=LR;
+visitor [label="Visitor\n(tourist, student, guide)"]; editor [label="Content editor"];
+sys [label="HeritageMap\nweb platform",fillcolor="#e6e6e6",penwidth=2,width=2];
+tiles [label="OpenStreetMap\nmap tiles"]; osrm [label="OSRM\nroad distances"]; src [label="history-akmola.kz\nheritage centre website"];
+visitor->sys [label="explores sites,\nbuilds routes"]; editor->sys [label="adds and checks\nsite records"];
+sys->tiles [label="requests map images"]; sys->osrm [label="requests distance table"]; editor->src [label="checks facts and\ncoordinates",style=dashed,constraint=false]; sys->src [label="links to source page",style=dashed]; }

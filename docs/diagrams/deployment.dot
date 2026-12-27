@@ -1,0 +1,5 @@
+digraph G { graph [fontname="Liberation Sans",fontsize=13,nodesep=.35,ranksep=.55,dpi=170]; node [fontname="Liberation Sans",fontsize=12,shape=box,style=filled,fillcolor=white]; edge [fontname="Liberation Sans",fontsize=10.5]; rankdir=LR;
+subgraph cluster_c { label="User device"; b [label="Web browser"]; }
+subgraph cluster_s { label="Linux server, Docker Compose"; p [label="Nginx\nHTTPS, static files"]; a [label="FastAPI container"]; d [label="PostgreSQL + PostGIS\ncontainer",shape=cylinder]; o [label="OSRM container\nKazakhstan extract"]; k [label="Daily database\nbackup",shape=folder]; }
+t [label="Tile server\n(external)"];
+b->p [label="HTTPS"]; p->a [label="HTTP"]; a->d [label="SQL"]; a->o [label="HTTP"]; d->k; b->t [label="HTTPS"]; }

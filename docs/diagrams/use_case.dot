@@ -1,0 +1,7 @@
+digraph G { graph [fontname="Liberation Sans",fontsize=13,nodesep=.35,ranksep=.55,dpi=170]; node [fontname="Liberation Sans",fontsize=12,shape=box,style=filled,fillcolor=white]; edge [fontname="Liberation Sans",fontsize=10.5]; rankdir=LR; 
+V [label="Visitor",shape=box]; E [label="Content editor",shape=box];
+subgraph cluster_s { label="HeritageMap"; node [shape=ellipse];
+u1 [label="View sites on map"]; u2 [label="Filter and search sites"]; u3 [label="Open site card"]; u4 [label="Build optimised route"]; u5 [label="Follow thematic route"]; u6 [label="Share route link"]; u7 [label="Add or edit site"]; u8 [label="Sign in"]; u9 [label="Validate site data"]; }
+V->u1 [dir=none]; V->u2 [dir=none]; V->u3 [dir=none]; V->u4 [dir=none]; V->u5 [dir=none]; 
+E->u7 [dir=none]; E->u8 [dir=none];
+u4->u6 [label="«extend»",style=dashed,dir=back]; u7->u9 [label="«include»",style=dashed]; }
